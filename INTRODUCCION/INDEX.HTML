@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DESARROLLO WEB</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>DESARROLLO WEB</h1>
+        <nav>
+            <button onclick="mostrarSeccion('INICIO')">INICIO</button>
+            <button onclick="mostrarSeccion('CONCEPTO')">CONCEPTO</button>
+            <button onclick="mostrarSeccion('TECNOLOGIA')">TECNOLOGIA</button>
+            <button onclick="mostrarSeccion('FIN')">FIN</button>
+        </nav>
+    </header>
+
+    <main>
+
+        <section id="INICIO" class="seccion">
+            <h2>Bienvenido a este espacio de aprendizaje y descubrimiento.</h2>
+         
+        </section>
+
+        <section id="CONCEPTO" class="seccion oculto">
+        <h1>DESARROLLO WEB</h1>
+           <ul>
+            <p>
+                Es el proceso de creación, construcción y mantenimiento de sitios
+                y aplicaciones que operar atraves de internet(o redes privadas) y se ejecutan en los navegadores WEB. 
+                Abarca desde páginas informativas simples hasta plataformas complejas como tiendas en linea
+                o redes sociales. Utilizando diversos lenguajes de programación y tecnologias. 
+            </p>
+            </ul>
+            <ul>
+            <img src="compu.jpg"width="500" height="300">
+            </ul>
+        </section>
+
+        <section id="TECNOLOGIA" class="seccion oculto">
+            <h1>TECNOLOGIAS PRINCIPALES</h1>
+
+            <button onclick="mostrarMensaje()">
+             
+               Mostrar Información
+            </button>
+            <p id="mensaje"></p>
+             
+
+             <h2>Frotend (Lado del cliente)</h2>
+            <ul>
+            
+        
+             <p>
+                ES todo lo que el usuario ve y con lo que interactúa directamente en su pantalla.
+            </p>
+            <ul>
+                <li>HTML: estructura de la página.</li>
+                <li>CSS: diseño y apariencia.</li>
+                <li>JavaScript: interacción y dinamismo.</li>
+            </ul>
+
+
+        <h2>Backend (Lado del servidor)</h2>
+            <ul>
+            
+        
+             <p>
+                Es la "trastienda" o la lógica que funciona en segundo plano. Se encarga de
+                procesar la información, comunicarse con bases de datos y garantizar que 
+                el sitio sea seguro y rápido.
+            </p>
+            <ul>
+                <li> PHP, Python, Java Node. js</li>
+                 <li> Lenguajes para bases de datos</li>
+                
+            </ul>
+
+
+            <h2>Full-Stack</h2>
+            <ul>
+            
+             <p>
+                Es el perfil profesional que combina conocimientos y hablilidades tanto en el Frodend como
+                en el Backend.
+            </p>
+            </ul>
+            <img src="Frodend.jpeg"width="500" height="300">
+
+
+        </section>
+
+
+        <section id="FIN" class="seccion oculto">
+            <h2>DESPEDIDA</h2>
+
+            <input type="text" id="nombre" placeholder="Ingrese su nombre">
+            <button onclick="saludar()">Enviar</button>
+
+            <p id="saludo"></p>
+
+        <ul>
+            <img src="gato.jpg"width="500" height="300">
+         </ul>
+        </section>
+
+    </main>
+
+    <script src="but.js"></script>
+
+</body>
+</html>
